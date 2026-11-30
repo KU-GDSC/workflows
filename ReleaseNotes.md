@@ -1,5 +1,16 @@
 # Release Notes
 
+## Release v1.0.1
+
+This bug fix corrects the syntax of publish statements for most modules, to
+reflect changes in the Nextflow v26 strict syntax. Some changes introduced
+in release v1.0.0 resulted in files not getting properly copied to the
+output directory when the workflow completed, and this bug fix corrects
+that error.
+
+This should not impact the output of any workflow, based on testing 
+with simulated data.
+
 ## Release v1.0.0
 
 This major release updates the syntax of all modules, workflows, and configs
